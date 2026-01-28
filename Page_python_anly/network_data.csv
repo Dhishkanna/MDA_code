@@ -1,0 +1,7 @@
+duration,protocol_type,src_bytes,dst_bytes,flag,label
+0,tcp,181,5450,SF,normal
+0,tcp,239,486,S0,attack
+0,udp,0,0,REJ,attack
+1,tcp,235,1337,SF,normal
+2,icmp,0,0,S0,attack
+3,tcp,300,1000,SF,normal
